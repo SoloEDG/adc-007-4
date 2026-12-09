@@ -10,7 +10,8 @@
     "test": "tsx --test src/domain.test.ts",
     "test:native": "python3 -m unittest discover -s native",
     "benchmark": "python3 native/benchmark.py",
-    "benchmark:pipeline": "python3 native/pipeline_benchmark.py"
+    "benchmark:pipeline": "python3 native/pipeline_benchmark.py",
+    "benchmark:sensitivity": "python3 native/sensitivity_benchmark.py"
   },
   "dependencies": {
     "lucide-react": "^0.577.0",
